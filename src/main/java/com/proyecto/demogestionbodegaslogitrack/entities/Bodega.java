@@ -15,8 +15,12 @@ import lombok.NoArgsConstructor;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Table;
+import jakarta.persistence.EntityListeners;
+
+import com.proyecto.demogestionbodegaslogitrack.listener.AuditoriaListener;
 
 @Entity
+@EntityListeners(AuditoriaListener.class)
 @Table(name = "bodegas")
 @Getter
 @Setter

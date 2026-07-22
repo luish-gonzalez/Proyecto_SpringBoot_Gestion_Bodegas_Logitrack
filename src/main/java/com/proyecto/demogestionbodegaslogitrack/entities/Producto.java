@@ -19,8 +19,11 @@ import lombok.Setter;
 import jakarta.validation.constraints.DecimalMin;
 
 import java.math.BigDecimal;
+import jakarta.persistence.EntityListeners;
+import com.proyecto.demogestionbodegaslogitrack.listener.AuditoriaListener;
 
 @Entity
+@EntityListeners(AuditoriaListener.class)
 @Table(name = "productos")
 @Getter
 @Setter

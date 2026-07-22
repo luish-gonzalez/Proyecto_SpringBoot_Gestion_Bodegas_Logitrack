@@ -15,8 +15,13 @@ import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
+import jakarta.persistence.EntityListeners;
+
+import com.proyecto.demogestionbodegaslogitrack.listener.AuditoriaListener;
+
 
 @Entity
+@EntityListeners(AuditoriaListener.class)
 @Table(name = "inventarios")
 @Getter
 @Setter

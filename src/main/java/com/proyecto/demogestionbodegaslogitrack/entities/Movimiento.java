@@ -16,8 +16,14 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
+import jakarta.persistence.EntityListeners;
+
+import com.proyecto.demogestionbodegaslogitrack.listener.AuditoriaListener;
+
+
 
 @Entity
+@EntityListeners(AuditoriaListener.class)
 @Table(name = "movimientos")
 @Getter
 @Setter
