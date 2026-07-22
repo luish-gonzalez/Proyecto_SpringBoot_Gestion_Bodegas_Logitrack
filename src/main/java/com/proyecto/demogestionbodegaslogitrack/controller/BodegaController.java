@@ -17,8 +17,6 @@ import com.proyecto.demogestionbodegaslogitrack.service.BodegaService;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.DeleteMapping;
 
-
-
 @RestController
 @RequestMapping("/bodegas")
 public class BodegaController {
@@ -37,8 +35,8 @@ public class BodegaController {
     @GetMapping("/{id}")
     public ResponseEntity<Bodega> buscarPorId(@PathVariable Long id) {
         return bodegaService.buscarPorId(id)
-            .map(ResponseEntity::ok)
-            .orElseGet(() -> ResponseEntity.notFound().build());
+                .map(ResponseEntity::ok)
+                .orElseGet(() -> ResponseEntity.notFound().build());
     }
 
     @PostMapping
@@ -65,3 +63,6 @@ public class BodegaController {
         return ResponseEntity.notFound().build();
     }
 }
+
+
+
