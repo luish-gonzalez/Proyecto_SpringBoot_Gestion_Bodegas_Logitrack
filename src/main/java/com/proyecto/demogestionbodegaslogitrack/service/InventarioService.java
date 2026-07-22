@@ -12,11 +12,6 @@ import com.proyecto.demogestionbodegaslogitrack.repository.InventarioRepository;
 import com.proyecto.demogestionbodegaslogitrack.repository.ProductoRepository;
 import java.util.Optional;
 
-import com.proyecto.demogestionbodegaslogitrack.entities.Producto;
-import com.proyecto.demogestionbodegaslogitrack.entities.Bodega;
-import com.proyecto.demogestionbodegaslogitrack.repository.ProductoRepository;
-import com.proyecto.demogestionbodegaslogitrack.repository.BodegaRepository;
-import java.util.Optional;
 
 @Service
 public class InventarioService {
